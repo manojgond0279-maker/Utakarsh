@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utakarsh's Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Utakarsh's Portfolio</h1>
+    <nav>
+      <a href="#about"><button style="background-color: rgb(4, 4, 4); color: white;">About</button></a>
+      <a href="#projects"><button style="background-color: rgb(0, 0, 0); color: white;">Projects</button></a>
+      <a href="#contact"><button style="background-color: rgb(0, 0, 0); color: white;">Contact</button></a>
+    </nav>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>Hi! I'm Utakarsh, a web developer passionate about building clean, responsive websites using HTML, CSS, and JavaScript. I love solving math problems and designing educational dashboards.</p>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Educational Dashboard</h3>
+        <p>A grid-style dashboard for students to track subjects, progress, and resources.</p>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Site</h3>
+        <p>This very site! Built with HTML and CSS to showcase my skills and interests.</p>
+      </div>
+      <div class="project-card">
+        <h3>Math Practice App</h3>
+        <p>A simple app to practice word problems on rational numbers and profit & loss.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: utakarsh83@gmail.com</p>
+    <p>Instagram: <a href="https://www.instagram.com/bhojpuriya.utakarsh.up50/"></a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Utakarsh. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
